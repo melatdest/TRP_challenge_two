@@ -21,7 +21,7 @@ A multi-provider AI content generation framework for music, video, and images.
 
 ```bash
 # Clone and install
-git clone <repository>
+git clone <https://github.com/melatdest/TRP1_MCP_Submission>
 cd ai-content
 uv sync
 
